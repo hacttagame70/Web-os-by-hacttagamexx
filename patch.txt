@@ -1,0 +1,17 @@
+--- app/page.tsx
++++ app/page.tsx
+@@ -967,11 +967,13 @@
+               autoFocus
+               placeholder="Tìm kiếm ứng dụng..."
+               className="w-full bg-transparent py-4 pl-14 pr-5 text-white placeholder-gray-400 focus:outline-none text-base font-light"
++              value={appSearch}
++              onChange={e => setAppSearch(e.target.value)}
+             />
+           </div>
+ 
+           <div className={`rounded-3xl p-8 min-h-[300px] flex flex-wrap content-start justify-center gap-8 animate-in slide-in-from-top-[20vh] fade-in duration-500 delay-75 ${glassClassesMenu}`}>
+-            {APP_REGISTRY.map(app => (
++            {APP_REGISTRY.filter(app => app.title.toLowerCase().includes(appSearch.toLowerCase())).map(app => (
+               <div 
+                 key={app.id}
+                 onClick={() => { openApp(app); setIsMenuOpen(false); }}

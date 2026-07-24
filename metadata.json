@@ -1,0 +1,6 @@
+{
+  "name": "WebOS Desktop",
+  "description": "A web-based desktop OS interface with a customizable clock widget and app menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

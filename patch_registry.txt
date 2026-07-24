@@ -1,0 +1,10 @@
+--- app/page.tsx
++++ app/page.tsx
+@@ -10,2 +10,3 @@
+   Wifi, Info, Trash2, FolderPlus, FilePlus
+ } from 'lucide-react';
+@@ -647,2 +648,4 @@
+   { id: 'settings', title: 'Cài đặt', icon: <Settings size={32} strokeWidth={1} /> },
++  { id: 'notepad', title: 'Notepad', icon: <FileText size={32} strokeWidth={1} /> },
++  { id: 'viewer', title: 'Viewer', icon: <ImageIcon size={32} strokeWidth={1} /> },
+ ];
